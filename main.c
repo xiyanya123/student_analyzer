@@ -17,7 +17,11 @@ int main(int argc, char *argv[]) {
         fprintf(stderr, "错误：文件中没有学生数据\n");
         return 1;
     }
-
+   int nonempty = count_nonempty_lines(argv[1]);
+   if (nonempty < 0) {
+    return 1;
+   }
+   printf("非空行数量：%d\n", nonempty);		
     double avg;
     int max_score, min_score;
     calculate_statistics(students, count, &avg, &max_score, &min_score);

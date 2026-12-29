@@ -14,5 +14,5 @@ void calculate_statistics(const Student students[], int count,
                           double *avg, int *max_score, int *min_score);
 void sort_students(Student students[], int count);
 void print_students(const Student students[], int count);
-
+int count_nonempty_lines(const char *filename);
 #endif
